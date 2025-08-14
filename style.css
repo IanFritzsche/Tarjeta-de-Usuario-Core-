@@ -1,0 +1,59 @@
+.container {
+    height: 600px;
+    width: 900px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(3, 0, 196, 0.5);
+}
+
+.profile-img {
+    border-radius: 50%;
+    height: 200px;
+    width: auto;
+    position: absolute;
+    margin-top: 30px;
+    margin-left: 65px;
+    outline: 3px solid white;
+}
+
+.top {
+    height: 130px;
+    width: 900px;
+    background-color: rgb(9, 0, 134);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.cuerpo {
+    display: flex;
+    flex-direction: column;
+    margin-left: 60px;
+    margin-right: 60px;
+
+}
+
+.name {
+    margin-top: 110px;
+    font-size: xx-large;
+    font-style: 'Arial', sans-serif;
+}
+
+.location, .aptitudes, .descripcion {
+    font-size: larger;
+    color: gray;
+    margin: 10px 0;
+}
+
+.descripcion {
+    margin-bottom: 20px;
+}
+
+.edit-profile {
+    margin-top: 40px;
+    font-style: 'Arial', sans-serif;
+    height: 40px;
+    width: 100px;
+    color: black;
+    border: none;
+    cursor: pointer;
+}
